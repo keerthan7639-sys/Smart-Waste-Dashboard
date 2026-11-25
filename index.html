@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Flashcard Quiz App</h1>
+        <p>Learn and test your knowledge!</p>
+
+        <div class="flashcard">
+            <h2 id="question">What is HTML?</h2>
+            <p id="answer" class="hidden">
+                HTML stands for HyperText Markup Language.
+            </p>
+        </div>
+
+        <button onclick="showAnswer()">Show Answer</button>
+
+        <div class="navigation">
+            <button onclick="previousCard()">Previous</button>
+            <button onclick="nextCard()">Next</button>
+        </div>
+
+        <h3>Add New Flashcard</h3>
+
+        <input type="text" id="newQuestion"
+            placeholder="Enter Question">
+
+        <input type="text" id="newAnswer"
+            placeholder="Enter Answer">
+
+        <button onclick="addCard()">Add Flashcard</button>
+        <button onclick="deleteCard()">Delete Flashcard</button>
+
+        <p id="count"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

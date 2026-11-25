@@ -1,0 +1,66 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    text-align: center;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    background: white;
+    width: 400px;
+    max-width: 90%;
+    margin: auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #333;
+}
+
+.flashcard {
+    background: #f0f0ff;
+    padding: 30px 15px;
+    margin: 20px 0;
+    border-radius: 10px;
+    min-height: 100px;
+}
+
+button {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #4b55b5;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 7px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.hidden {
+    display: none;
+}
+
+.navigation {
+    margin: 15px;
+}
+
+#count {
+    color: #555;
+    font-weight: bold;
+}
